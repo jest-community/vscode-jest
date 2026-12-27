@@ -797,7 +797,7 @@ Virtual folders inherit settings from the parent workspace but can override thes
   "jest.jestCommandLine": "yarn test",
   "jest.virtualFolders": [
     {"name": "unit-tests"},
-    {"name": "integration-tests", , "runMode": "on-demand", "jestCommandLine": "yarn test --config=jest.integration.config.js"}
+    {"name": "integration-tests", "runMode": "on-demand", "jestCommandLine": "yarn test --config=jest.integration.config.js"}
   ]
 }
 ```
